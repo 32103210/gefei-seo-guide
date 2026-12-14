@@ -1588,17 +1588,17 @@ Adsense后台有A/B测试功能，可以测试不同广告格式、不同位置�
 ### 12.5 收入估算实操
 
 **步骤**：
-1. Similarweb 查看网站UV（月访问量）
-2. 在Similarweb查看平均每个UV产生的访问次数
-3. 在Similarweb查看平均每个UV产生的PV数
-4. 在Adsense后台查看ECPM数据
-5. 计算月收入
 
-**案例（calculator-online.net）**：
-- 月UV ≈ 180万次访问 / 30天 = 6万日UV
-- 平均每个UV 2.36个PV
-- 网站在首页和内页都有广告位
-- ECPM ≈ 4美元（欧美用户）
+1. 在 Similarweb 记下统计月份、域名范围、月访问次数（Visits）和每次访问浏览页数（Pages per Visit）。同一位访客一天内可以访问多次，日 UV 需要按天去重统计。
+2. 用月访问次数 × 每次访问浏览页数估算月 PV。如果报告提供的是每位访客浏览页数（PV/UV），就用同月的独立访客数配对计算。
+3. 自己的站可以先用同月、同范围的站内会话数核对外部估计，参见 [Vaneform 的流量估算核对示例](https://vaneform.com/zh/guides/how-accurate-are-traffic-estimates#measure-error-on-a-site-you-control)。
+4. 在 AdSense 后台查看[网页 RPM](https://support.google.com/adsense/answer/112030?hl=zh-Hans)，用月 PV ÷ 1000 × 网页 RPM 估算月收入。若用[广告 RPM](https://support.google.com/adsense/answer/112032?hl=zh-Hans)，就用月广告展示次数作为计算基数。
+
+**案例（calculator-online.net，沿用原文数字演算）**：
+
+- 180 万次月访问 ÷ 30 天 = 日均 6 万次访问。仅凭这个数还无法推算日 UV。
+- 原例中的 2.36 页按访客统计，需要补充月 UV 才能算月 PV。若核对报表后确认是每次访问 2.36 页，则月 PV 约为 180 万 × 2.36 = 424.8 万。
+- 原例给出的 4 美元是每千次广告展示的收入。首页和内页都有广告位，需另估当月广告展示次数才能按这个单价计算收入。
 
 ### 12.6 DateTimeGo完整广告费计算
 
